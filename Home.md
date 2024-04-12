@@ -12,3 +12,6 @@ There's not really much here, but that's alright! Just use the below sections to
 * [Source Code](https://github.com/RepeatGitHub/VinkiMod)
 * [Releases](https://github.com/RepeatGitHub/VinkiMod/releases)
 * How to add your own Art Spots (WIP)
+
+### General:
+* [Credits](https://github.com/RepeatGitHub/VinkiMod/wiki/Credits)
