@@ -9,6 +9,6 @@ There's not really much here, but that's alright! Just use the below sections to
 * Known issues
 
 ### For developers:
-* Source Code
-* Releases
+* [Source Code](https://github.com/RepeatGitHub/VinkiMod)
+* [Releases](https://github.com/RepeatGitHub/VinkiMod/releases)
 * How to add your own Art Spots (WIP)
