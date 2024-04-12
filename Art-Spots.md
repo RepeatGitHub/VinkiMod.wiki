@@ -12,9 +12,11 @@ There are 3 different graffiti icons you can have when hovering over an Art Spot
 1. Five Pebbles Can
 
 This one is a reference to Five Pebbles's classic pink-and-orange color scheme.
+
 2. Vinki Can
 
 This one, of course, is a reference to Vinki's orange tail with blue stripes.
+
 3. Miscellaneous Can 1
 
 This one is a reference to the placeholder textures for Vinki.
