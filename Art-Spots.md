@@ -6,7 +6,13 @@
 ### Celeste
 **Prologue:**
 
-There is an Art Spot next to the Intro Car, which when used paints a smiley face on the front, shortens the car's antenna, and writes what can be made out to say "Vinki was here" on the side.
+* There is an Art Spot next to the Intro Car, which when used paints a smiley face on the front, shortens the car's antenna, and writes what can be made out to say "Vinki was here" on the side.
+
+**Forsaken City:**
+
+* The first Art Spot is on the "A" of the big sign near the spikes on the room to the left of the first checkpoint.
+* The second Art Spot is in Theo's room, on his tent.
+* The third Art Spot
 ## Graffiti Icon Easter Eggs
 There are 3 different graffiti icons you can have when hovering over an Art Spot, and which one you get randomizes each time you load a level or move between rooms. Below is an explanation of their appearance and why. (May contain very minor Rain World spoilers!)
 1. Five Pebbles Can
