@@ -6,7 +6,7 @@ There's not really much here, but that's alright! Just use the below sections to
 * [Introduction](https://github.com/RepeatGitHub/VinkiMod/wiki/Introduction)
 * [Art Spot List](https://github.com/RepeatGitHub/VinkiMod/wiki/Art-Spots)
 * [Issue/bug tracker](https://github.com/RepeatGitHub/VinkiMod/issues)
-* [Known Issues/Bugs](https://github.com/RepeatGitHub/VinkiMod/wiki/Known-Issues-Bugs)
+* [Known Issues/Bugs](https://github.com/RepeatGitHub/VinkiMod/wiki/Known-Issues-and-Bugs)
 
 ### For developers:
 * [Source Code](https://github.com/RepeatGitHub/VinkiMod)
