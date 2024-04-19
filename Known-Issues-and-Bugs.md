@@ -8,3 +8,4 @@ These are issues or bugs that I'm probably not advanced enough to fix myself.
 ### Likely To Fix
 These are issues or bugs that are actually unintended and that I plan on fixing ASAP!
 * Textures aren't fully done yet
+* Chapter textures for vanilla maps aren't replaced
