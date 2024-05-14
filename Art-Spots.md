@@ -18,6 +18,9 @@
 
 * The first Art Spot is to the immediate left of the Crystal Heart in the first subchapter.
    * Fun fact: If you use this Art Spot, the decal will also show near the Crystal Heart in the Awake subchapter.
+* The second Art Spot is inside the dream block that's in the same room as the mirror.
+* The third Art Spot is in the dead center of the leftmost dream block in the rightmost room with a berry before the Badeline chase.
+* The fourth Art Spot is in the room halfway through the chase that Badeline doesn't follow you into with a strawberry.
 
 **Celestial Resort:**
 
