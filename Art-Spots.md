@@ -41,3 +41,17 @@ This one, of course, is a reference to Vinki's orange tail with blue stripes.
 3. Miscellaneous Can 1
 
 This one is a reference to the placeholder textures for Vinki.
+
+4. i forgor
+
+5. Rarefaction Can
+
+This one resembles the Rarefaction cell from Rivulet's campaign.
+
+6. No Significant Harassment Can
+
+This one is a reference to NSH's green head and purple body.
+
+7. Looks To The Moon Can
+
+This one is a reference to LTTM's post-collapse blue-and-light-green color scheme.
