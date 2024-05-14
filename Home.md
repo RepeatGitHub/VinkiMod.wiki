@@ -15,3 +15,4 @@ There's not really much here, but that's alright! Just use the below sections to
 
 ### General:
 * [Credits](https://github.com/RepeatGitHub/VinkiMod/wiki/Credits)
+* [Vinki Inaccuracies](https://github.com/RepeatGitHub/VinkiMod/blob/main/FunFacts.txt)
