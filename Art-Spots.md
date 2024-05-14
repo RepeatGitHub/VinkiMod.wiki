@@ -13,7 +13,12 @@
 * The first Art Spot is on the "A" of the big sign near the spikes on the room to the left of the first checkpoint.
 * The second Art Spot is in Theo's room, on his tent.
 * The third Art Spot is in the room with the "It's not just a watch" poster, over the watch.
-
+* The fourth Art Spot is in the room to the top left of the previous one, on the down-pointing sign.
+* The fifth Art Spot is in the room with the "Are you beach ready?" poster, over the face of the woman.
+* The sixth Art Spot is in the room with the two upwards zip movers, on the down-pointing sign. (This is the same one as the fourth Art Spot.)
+* The seventh Art Spot is in the next room, on the "Bubbles" sign.
+* The eighth Art Spot is in the room to the right of the cassette room, on the "Man Up" sign.
+* The ninth Art Spot is in the final room, on the memorial.
 
 **Old Site:**
 
