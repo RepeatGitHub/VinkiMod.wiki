@@ -34,6 +34,7 @@
 * The first Art Spot is in the lobby of the hotel, on the circular painting.
 * The second Art Spot is in the same room as the Pico-8 computer, on the pipes that are on the way to the secret passage.
   * Fun fact: If you use this Art Spot and have Strawberry Jam installed, the first room of Pinball Purgatory actually has the same decal in almost the exact same spot.
+* The third Art Spot is within the speedrun skip at the second-to-last room of the Elevator Shaft subchapter.
 ## Graffiti Icon Easter Eggs
 There are 3 different graffiti icons you can have when hovering over an Art Spot, and which one you get randomizes each time you load a level or move between rooms. Below is an explanation of their appearance and why. (May contain very minor Rain World spoilers!)
 1. Five Pebbles Can
