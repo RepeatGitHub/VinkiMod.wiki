@@ -42,7 +42,9 @@ This one, of course, is a reference to Vinki's orange tail with blue stripes.
 
 This one is a reference to the placeholder textures for Vinki.
 
-4. i forgor
+4. Double Dash Can
+
+This one is a reference to how Vinki's tail looks when he has two dashes.
 
 5. Rarefaction Can
 
