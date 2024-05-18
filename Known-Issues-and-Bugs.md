@@ -9,3 +9,5 @@ These are issues or bugs that I'm probably not advanced enough to fix myself.
 These are issues or bugs that are actually unintended and that I plan on fixing ASAP!
 * Textures aren't fully done yet
 * Chapter textures for vanilla maps aren't replaced
+* Sprites for Madeline on the map aren't replaced
+* When in Dream Blocks, the graffiti indicator doesn't show.
