@@ -1,7 +1,7 @@
 The **Vinki Mod** is a mod that adds The Vinki by [OlayColay](https://artfight.net/~OlayColay) to Celeste as a playable character! Not just that, but thanks to the power of _modding_, you can actually paint graffiti on various different spots throughout vanilla and some modded maps!
 
 ## Installation:
-This mod requires [Skin Mod Helper Plus](https://gamebanana.com/mods/473796) as a dependency in order to work. Other than that, you can just download the mod from the Gamebanana page, install it into Everest, and enjoy!
+This mod requires [Skin Mod Helper Plus](https://gamebanana.com/mods/473796), Extended Variant Mode, Frost Helper, and Viv Helper as dependencies in order to work. Other than that, you can just download the mod from the Gamebanana page, install it into Everest, and enjoy!
 
 ## Playing as Vinki:
 To start playing as Vinki, navigate to your Mod Options, scroll down to the section that says "Skin Mod Helper", and scroll through the Player Skin option until you find Vinki!
