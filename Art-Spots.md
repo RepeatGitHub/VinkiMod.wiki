@@ -38,7 +38,7 @@
 * The fourth Art Spot is within the speedrun skip at the second-to-last room of the Elevator Shaft subchapter.
 * The fifth Art spot is actually right below the heart in the B-Side. It is synced with the third Art Spot.
 
-### Strawberry Jam Beginner
+### Strawberry Jam
 **Beginner Lobby:**
 
 * The first Art Spot is next to the slugcat statue, which can be found by going down from the top-right-most bench.
