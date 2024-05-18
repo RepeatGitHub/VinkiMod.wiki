@@ -37,6 +37,14 @@
 * The third Art Spot is in the towels section of the second subchapter, in the bottom left of the room with the flying strawberry. (It's behind the towels, so you'll need to do the backwards secret.)
 * The fourth Art Spot is within the speedrun skip at the second-to-last room of the Elevator Shaft subchapter.
 * The fifth Art spot is actually right below the heart in the B-Side. It is synced with the third Art Spot.
+
+### Strawberry Jam Beginner
+**Beginner Lobby:**
+
+* The first Art Spot is next to the slugcat statue, which can be found by going down from the top-right-most bench.
+
+***
+
 ## Graffiti Icon Easter Eggs
 There are 3 different graffiti icons you can have when hovering over an Art Spot, and which one you get randomizes each time you load a level or move between rooms. Below is an explanation of their appearance and why. (May contain very minor Rain World spoilers!)
 1. Five Pebbles Can
