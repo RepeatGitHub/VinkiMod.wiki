@@ -1,12 +1,1 @@
-### Won't Fix
-These are issues or bugs that I won't be fixing, because most likely they're intended.
-* N/A
-### Likely Won't Fix
-These are issues or bugs that I'm probably not advanced enough to fix myself.
-* Graffiti doesn't work properly if you enter a level before changing to the Vinki skin.
-### Likely To Fix
-These are issues or bugs that are actually unintended and that I plan on fixing ASAP!
-* Textures aren't fully done yet
-* Chapter textures for vanilla maps aren't replaced
-* Sprites for Madeline on the map aren't replaced
-* When in Dream Blocks, the graffiti indicator doesn't show.
+This page is depreciated! Look [here](https://github.com/users/RepeatGitHub/projects/3/views/1) instead.
