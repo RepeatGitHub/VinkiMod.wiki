@@ -34,7 +34,7 @@ Adds a DecalNamespace, and returns the index. Be sure to pair with AddTextureNam
 
 Adds a new location for customDecals and hasCustomDecals. (This will not break if two mods try to create the same level, but it will slightly affect performance!)
 
-`AddCustomDecals(string LevelIn, int[][] theCustomDecals)`
+`AddCustomDecals(string LevelIn, int[][] theCustomDecals)`:
 
 Adds custom decals to the specified level.
 
