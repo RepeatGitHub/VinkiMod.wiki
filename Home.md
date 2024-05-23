@@ -11,6 +11,7 @@ There's not really much here, but that's alright! Just use the below sections to
 ### For developers:
 * [Source Code](https://github.com/RepeatGitHub/VinkiMod)
 * [Releases](https://github.com/RepeatGitHub/VinkiMod/releases)
+* [Understanding how the mod works](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation)
 * [How to use Interop for compatibility](https://github.com/RepeatGitHub/VinkiMod/wiki/Interop)
 
 ### General:
