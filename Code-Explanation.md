@@ -10,7 +10,7 @@ This is a relatively simple array with each of the maps that have Art Spots. How
 This array has 3 layers. The first layer contains all of the levels, indexed by their order in [hasArtSpots](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation#hasartspots) respectively. The second layer contains all of the Art Spots for that level. And the third just contains 5 integers, of which is the data of the Art Spot. An Art Spot looks like this: [x, y, width, height, texture index¹].
 ## Custom Decals
 ### decalNamespaces
-Similarly to textureNamespaces/textureReplaceNamespaces, this array is the path to a png file in any mod minus the **ModName/Graphics/Atlases/Gameplay/** at the start of it. However, for convenience, it also removes the **_x** or **_y** at the end. This is because, for custom decals, all of the unreplaced decals have **_x** at the end, and all of the replaced decals have **_y** at the end. (This doesn't automatically add to textureNamespaces nor textureReplaceNamespaces automatically, so simply just add the file paths with **_x**/**_y** at the end to each one respectively!
+Similarly to [textureNamespaces/textureReplaceNamespaces](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation#texturenamespacestexturereplacenamespaces), this array is the path to a png file in any mod minus the **ModName/Graphics/Atlases/Gameplay/** at the start of it. However, for convenience, it also removes the **_x** or **_y** at the end. This is because, for custom decals, all of the unreplaced decals have **_x** at the end, and all of the replaced decals have **_y** at the end. (This doesn't automatically add to [textureNamespaces nor textureReplaceNamespaces](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation#texturenamespacestexturereplacenamespaces) automatically, so simply just add the file paths with **_x**/**_y** at the end to each one respectively!
 ### hasCustomDecals
 Similarly to hasArtSpots, this array contains all of the maps that have custom decals. The naming convention with the _Something at the end is the same, too.
 ### customDecals
@@ -22,7 +22,7 @@ This one is a simple array with all of the graffiti-compatible characters. (This
 This array uses multiple of **int[a,b]** within. For each one, the code checks if the texture of index¹ a is replaced, and if it is, it also replaces the texture of index¹ b.
 
 ## Key
-¹ - The texture index this refers to is the index in textureNamespaces and textureReplaceNamespaces.
+¹ - The texture index this refers to is the index in [textureNamespaces and textureReplaceNamespaces](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation#texturenamespacestexturereplacenamespaces).
 
 ² - The "Layer" is either Background, Foreground, or Super Foreground, which corresponds to numbers 0, 1, and 2 respectively. Background is the default, being behind the player, Foreground is for most Dream Block Graffiti, being in front of Dream Blocks but not everything, and Super Foreground is in front of everything except for FG effects.
 
