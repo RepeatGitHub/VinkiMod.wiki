@@ -7,7 +7,7 @@
 
 Adds compatibility for a skin with the ID \<characterID\> to use graffiti.
 
-## Custom Art Spots
+## Custom Art Spots (All of these ones are not finished yet and should not be used)
 `AddTextureNamespaces(string textureNamespace, string textureReplaceNamespace)`:
 
 Adds a textureNamespace/textureReplaceNamespace, and returns the index. If it returns -1, then something in the code went wrong.
@@ -23,3 +23,17 @@ Adds art spots to the specified level.
 `AddArtSpot(string LevelIn, int[] theArtSpot)`:
 
 Adds a single art spot to the specified level. Slightly optimized over using AddArtSpots with only one art spot added.
+
+## Custom Decals
+
+`AddDecalNamespace(string decalNamespace)`:
+
+Adds a DecalNamespace, and returns the index. Be sure to pair with AddTextureNamespaces!
+
+`AddCustomDecalsLocation(string LevelIn)`:
+
+Adds a new location for customDecals and hasCustomDecals. (This will not break if two mods try to create the same level, but it will slightly affect performance!)
+
+`AddCustomDecals(string LevelIn, int[][] theCustomDecals)`
+
+Adds custom decals to the specified level.
