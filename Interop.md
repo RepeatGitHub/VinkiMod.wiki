@@ -37,3 +37,13 @@ Adds a new location for customDecals and hasCustomDecals. (This will not break i
 `AddCustomDecals(string LevelIn, int[][] theCustomDecals)`
 
 Adds custom decals to the specified level.
+
+`AddCustomDecal(string LevelIn,int[] theCustomDecal)`:
+
+Adds a single custom decal to the specified level. Slightly optimized over using AddCustomDecals with only one decal added.
+
+## Miscellaneous
+
+`AddAlsoReplace(int[] AddedArray)`:
+
+Adds an entry to AlsoReplace. This does require you to look at the code to understand.
