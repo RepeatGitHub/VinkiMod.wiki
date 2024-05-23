@@ -22,8 +22,8 @@ This one is a simple array with all of the graffiti-compatible characters. (This
 This array uses multiple of **int[a,b]** within. For each one, the code checks if the texture of index¹ a is replaced, and if it is, it also replaces the texture of index¹ b.
 
 ## Key
-¹ - (The texture index this refers to is the index in textureNamespaces and textureReplaceNamespaces.)
+¹ - The texture index this refers to is the index in textureNamespaces and textureReplaceNamespaces.
 
 ² - The "Layer" is either Background, Foreground, or Super Foreground, which corresponds to numbers 0, 1, and 2 respectively. Background is the default, being behind the player, Foreground is for most Dream Block Graffiti, being in front of Dream Blocks but not everything, and Super Foreground is in front of everything except for FG effects.
 
-³ - (The decal index this refers to is the index in decalNamespaces.)
+³ - The decal index this refers to is the index in decalNamespaces.
