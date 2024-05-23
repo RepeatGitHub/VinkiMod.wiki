@@ -47,3 +47,13 @@ Adds a single custom decal to the specified level. Slightly optimized over using
 `AddAlsoReplace(int[] AddedArray)`:
 
 Adds an entry to AlsoReplace. This does require you to look at the code to understand.
+
+## Examples
+
+### Adding an Art Spot for an existing texture in textureNamespaces in a custom level:
+
+```// Sets up your mod for being a location with Art Spots.
+AddArtSpotsLocation("MyEpicMod/Maps/MyLevel_Normal");
+// Sets up your art spot.
+AddArtSpot("MyEpicMod/Maps/MyLevel_Normal",[0,0,320,240,0]); // Makes the Art Spot be a rectangle starting at (0,0), and being 320x240. It replaces the intro car.
+```
