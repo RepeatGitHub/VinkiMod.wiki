@@ -14,7 +14,7 @@ Similarly to textureNamespaces/textureReplaceNamespaces, this array is the path 
 ### hasCustomDecals
 Similarly to hasArtSpots, this array contains all of the maps that have custom decals. The naming convention with the _Something at the end is the same, too.
 ### customDecals
-Similarly to how artSpots works, there are 3 layers to this array. The first layer contains all of the levels indexed by their respective hasCustomDecals order, the second layer contains all of the custom decals for the level, and the third contains the information for each decal. The custom decal internally looks like this: [x, y, width (usually just 1), height (usually just 1), layering², decal index].
+Similarly to how artSpots works, there are 3 layers to this array. The first layer contains all of the levels indexed by their respective hasCustomDecals order, the second layer contains all of the custom decals for the level, and the third contains the information for each decal. The custom decal internally looks like this: [x, y, width (usually just 1), height (usually just 1), layering², decal index³].
 ## Miscellaneous
 ### graffitiUsers
 This one is a simple array with all of the graffiti-compatible characters. (This also includes the silhouette variants by including their **SkinName** from **SkinModHelperConfig.yaml** too.)
@@ -23,5 +23,5 @@ This array uses multiple of **int[a,b]** within. For each one, the code checks i
 
 ## Key
 ¹ - (The texture index this refers to is the index in textureNamespaces and textureReplaceNamespaces.)
-² - 
-³ - 
+² - The "Layer" is either Background, Foreground, or Super Foreground, which corresponds to numbers 0, 1, and 2 respectively. Background is the default, being behind the player, Foreground is for most Dream Block Graffiti, being in front of Dream Blocks but not everything, and Super Foreground is in front of everything except for FG effects.
+³ - (The decal index this refers to is the index in decalNamespaces.)
