@@ -20,6 +20,9 @@ Similarly to how [artSpots](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-E
 This one is a simple array with all of the graffiti-compatible characters. (This also includes the silhouette variants by including their **SkinName** from **SkinModHelperConfig.yaml** too.)
 ### alsoReplace
 This array uses multiple of **int[a,b]** within. For each one, the code checks if the texture of index¹ a is replaced, and if it is, it also replaces the texture of index¹ b.
+## Save Data
+### settingsArtChanged
+This array is directly tied to the index of [textureNamespaces/textureReplaceNamespaces](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation#texturenamespacestexturereplacenamespaces), and each entry in that array has an entry in this one too. This is the reason that textures added via Interop are currently unavailable.
 
 ## Key
 ¹ - The texture index this refers to is the index in [textureNamespaces and textureReplaceNamespaces](https://github.com/RepeatGitHub/VinkiMod/wiki/Code-Explanation#texturenamespacestexturereplacenamespaces).
