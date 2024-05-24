@@ -58,3 +58,6 @@ AddArtSpotsLocation("MyEpicMod/Maps/MyLevel_Normal");
 // Sets up your art spot.
 AddArtSpot("MyEpicMod/Maps/MyLevel_Normal",[0,0,320,240,0]); // Makes the Art Spot be a rectangle starting at (0,0), and being 320x240. It replaces the intro car.
 ```
+
+### Adding a custom decal (from custom files) to any existing level
+```
