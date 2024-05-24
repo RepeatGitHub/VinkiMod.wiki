@@ -74,4 +74,5 @@ AddCustomDecal("Celeste/8-Core", [50,50,1,1,0,myIndex]);
 ```
 // No way, a banana man with a spray paint can!
 AddGraffitiCharacter("Monk_Scug");
+AddGraffitiCharacter("Monk_Scug_Silhouette");
 ```
