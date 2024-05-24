@@ -69,3 +69,9 @@ AddCustomDecalsLocation("Celeste/8-Core");
 // Adds the decal to the level at coordinates (50,50).
 AddCustomDecal("Celeste/8-Core", [50,50,1,1,0,myIndex]);
 ```
+
+### Letting a custom character use graffiti
+```
+// No way, a banana man with a spray paint can!
+AddGraffitiCharacter("Monk_Scug");
+```
