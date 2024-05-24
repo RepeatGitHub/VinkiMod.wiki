@@ -62,5 +62,10 @@ AddArtSpot("MyEpicMod/Maps/MyLevel_Normal",[0,0,320,240,0]); // Makes the Art Sp
 ### Adding a custom decal (from custom files) to any existing level
 ```
 // Existing files: Two pngs, named epic_graffiti_x and epic_graffiti_y, in the folder named MyMod/Graphics/Atlases/Gameplay/decals/mymod/graffiti/
-// Adds the level as a location for graffiti, and stores the index.
-var myIndex = AddDecalNamespace("
+// Creates the decal, and stores the index.
+var myIndex = AddDecalNamespace("decals/mymod/graffiti/epic_graffiti");
+// Adds the location for the decal, assuming it hasn't been added yet.
+AddCustomDecalsLocation("Celeste/8-Core");
+// Adds the decal to the level at coordinates (50,50).
+AddCustomDecal("Celeste/8-Core", [50,50,1,1,0,myIndex]);
+```
